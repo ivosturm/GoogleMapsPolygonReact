@@ -1,4 +1,4 @@
-import {createElement, useEffect, Fragment}  from "react";
+import {useEffect}  from "react";
 
 import {ObjectItem,EditableValue,ListValue, ListActionValue, ListAttributeValue,ValueStatus, ListWidgetValue} from "mendix";
 import { Big } from "big.js";
@@ -21,7 +21,9 @@ import { TerraDraw } from "terra-draw";
 
 import {Position} from 'geojson';
 import { TerraDrawModeId } from "./TerraDrawConfig";
-import { HexColorStyling } from "terra-draw/dist/common";
+import type { TerraDrawExtend } from "terra-draw";
+
+type HexColorStyling = TerraDrawExtend.HexColorStyling;
 
 const libraries = ["geometry"];
 

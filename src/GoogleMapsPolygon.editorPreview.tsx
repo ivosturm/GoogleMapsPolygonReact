@@ -1,4 +1,4 @@
-import { createElement, ReactElement } from "react";
+import { ReactElement } from "react";
 import { GoogleMapsPolygonPreviewProps } from "../typings/GoogleMapsPolygonProps";
 
 export function preview(props: GoogleMapsPolygonPreviewProps): ReactElement {

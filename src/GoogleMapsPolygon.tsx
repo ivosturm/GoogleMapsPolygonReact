@@ -1,4 +1,4 @@
-import { Component, ReactNode, createElement } from "react";
+import { Component, ReactNode } from "react";
 import { ValueStatus } from "mendix";
 import { GoogleMapsContainer }  from "./components/GoogleMapsContainer";
 import "./ui/GoogleMapsPolygon.css";

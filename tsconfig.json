@@ -3,12 +3,11 @@
   "compilerOptions": {
     "baseUrl": ".",
     "rootDir": "./",
-    "jsxFragmentFactory": "Fragment",
 	"types": ["react", "jest",  "google.maps"],
 	"strictPropertyInitialization": false,
     "target": "es5",
     "lib": [ "es2016", "dom" ],
-	"jsx": "react",
+	"jsx": "react-jsx",
 	"esModuleInterop": true
   },
   "exclude": [

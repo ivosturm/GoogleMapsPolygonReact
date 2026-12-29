@@ -1,10 +1,11 @@
-/** @jsx React.createElement */
-import React, { Fragment } from 'react';
+import React from 'react';
 import {Position} from 'geojson';
 
 import {logNode, useTerraDraw} from './useTerraDraw';
 import { TerraDraw } from 'terra-draw';
-import { HexColorStyling } from 'terra-draw/dist/common';
+import type { TerraDrawExtend } from 'terra-draw';
+
+type HexColorStyling = TerraDrawExtend.HexColorStyling;
 
 type TerraDrawLayerProps = {
   children: (draw: ReturnType<typeof useTerraDraw>) => React.ReactNode;

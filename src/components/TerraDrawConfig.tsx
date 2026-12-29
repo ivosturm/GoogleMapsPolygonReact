@@ -3,7 +3,9 @@ import {
   TerraDrawPolygonMode,
   TerraDrawSelectMode
 } from 'terra-draw';
-import { HexColorStyling } from 'terra-draw/dist/common';
+import type { TerraDrawExtend } from 'terra-draw';
+
+type HexColorStyling = TerraDrawExtend.HexColorStyling;
 
 export type TerraDrawModeId =
   | 'select'

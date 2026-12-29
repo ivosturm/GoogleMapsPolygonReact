@@ -1,6 +1,6 @@
 import {  Map as GoogleMap, useApiIsLoaded, useMap } from '@vis.gl/react-google-maps';
 
-import React, { createElement, Fragment, useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 import {ObjectItem, ListActionValue, EditableValue, ListWidgetValue} from "mendix";
 import { Big } from "big.js";
